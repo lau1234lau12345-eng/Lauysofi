@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#302447">
+  <meta name="description" content="Sofi & Lau: una historia de 2026. Una novela visual pixel art.">
+  <title>Sofi & Lau: Una historia de 2026</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="app">
+    <section id="title-screen" class="screen title-screen">
+      <div class="title-art" role="img" aria-label="Ilustración pixel art de Sofi y Lau al atardecer"></div>
+      <div class="title-overlay">
+        <p class="eyebrow">UNA NOVELA VISUAL · 2026</p>
+        <h1>Sofi <span>♥</span> Lau</h1>
+        <p class="subtitle">Una historia de encuentros, casualidades<br>y momentos que se vuelven recuerdos.</p>
+        <div class="title-actions">
+          <button id="start-btn" class="primary">Nueva partida</button>
+          <button id="continue-btn" class="secondary" hidden>Continuar</button>
+          <button id="memories-btn" class="secondary">Álbum de recuerdos</button>
+        </div>
+        <p class="tiny">Hecho con cariño · Enero — Diciembre 2026</p>
+      </div>
+    </section>
+
+    <section id="game-screen" class="screen game-screen" hidden>
+      <header class="topbar">
+        <button id="home-btn" class="icon-btn" aria-label="Volver al menú">⌂</button>
+        <div class="chapter-heading">
+          <span id="chapter-number">CAPÍTULO 01</span>
+          <strong id="chapter-title">Enero · El primer mensaje</strong>
+        </div>
+        <button id="journal-btn" class="icon-btn" aria-label="Abrir diario">▤</button>
+      </header>
+
+      <div class="game-layout">
+        <div class="scene-window" id="scene-window">
+          <div class="scene-sky"></div>
+          <div class="scene-sun"></div>
+          <div class="scene-back-hills"></div>
+          <div class="scene-mid"></div>
+          <div class="scene-ground"></div>
+          <div class="scene-props" id="scene-props"></div>
+          <div class="scene-sprites" id="scene-sprites">
+            <div class="sprite sprite-lau" id="sprite-lau"><div class="sprite-head"></div><div class="sprite-body"></div></div>
+            <div class="sprite sprite-sofi" id="sprite-sofi"><div class="sprite-head"></div><div class="sprite-body"></div></div>
+          </div>
+          <div id="scene-caption" class="scene-caption">Una historia empieza con un pequeño mensaje.</div>
+          <div id="special-animation" class="special-animation" aria-live="polite"></div>
+        </div>
+
+        <section class="dialogue-panel">
+          <div class="speaker-line">
+            <span id="speaker-name">Narrador</span>
+            <span id="scene-date">ENERO 2026</span>
+          </div>
+          <p id="dialogue-text" class="dialogue-text">Todo empieza en enero de 2026…</p>
+          <div id="choices" class="choices"></div>
+          <div class="dialogue-controls">
+            <button id="back-btn" class="secondary small-btn">Anterior</button>
+            <span id="progress-label">1 / 1</span>
+            <button id="next-btn" class="primary small-btn">Siguiente ▶</button>
+          </div>
+        </section>
+      </div>
+      <nav class="chapter-nav" aria-label="Capítulos">
+        <button id="prev-month" class="secondary">← Mes anterior</button>
+        <span id="month-progress">ENERO · 2026</span>
+        <button id="next-month" class="secondary">Mes siguiente →</button>
+      </nav>
+    </section>
+
+    <section id="journal-screen" class="screen journal-screen" hidden>
+      <header class="topbar">
+        <button id="journal-close" class="icon-btn">←</button>
+        <div class="chapter-heading"><span>DIARIO</span><strong>Álbum de recuerdos</strong></div>
+        <span class="icon-btn">♥</span>
+      </header>
+      <div class="journal-content">
+        <h2>Pequeños grandes momentos</h2>
+        <p>Los recuerdos que fueron apareciendo a lo largo de 2026.</p>
+        <div id="memory-grid" class="memory-grid"></div>
+      </div>
+    </section>
+
+    <section id="ending-screen" class="screen ending-screen" hidden>
+      <div class="ending-content">
+        <p class="eyebrow">25 DE DICIEMBRE DE 2026</p>
+        <h1>Y esto recién empieza…</h1>
+        <p>Un año lleno de primeras veces, risas, regalos, logros y muchísimo amor.</p>
+        <img src="assets/images/final-photo.webp" alt="Sofi y Lau juntos">
+        <h2>CONTINUARÁ...</h2>
+        <p class="ending-small">Gracias por ser parte de mi historia. ♥</p>
+        <button id="ending-home" class="primary">Volver al inicio</button>
+      </div>
+    </section>
+  </main>
+  <script src="js/chapters.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
